@@ -13,12 +13,12 @@
 
   "repository": {
     "type": "git",
-    "url": "https://github.com/Amitk003/vibe-guard.git"
+    "url": "https://github.com/Amitk003/VibeGuard.git"
   },
   "bugs": {
-    "url": "https://github.com/Amitk003/vibe-guard/issues"
+    "url": "https://github.com/Amitk003/VibeGuard/issues"
   },
-  "homepage": "https://github.com/Amitk003/vibe-guard#readme",
+  "homepage": "https://github.com/Amitk003/VibeGuard#readme",
   "keywords": [
     "security",
     "linter",

@@ -44,8 +44,8 @@ VibeGuard automatically scans your code in real-time and detects:
 
 ### From Source (Development)
 ```bash
-git clone https://github.com/Amitk003/vibe-guard.git
-cd vibe-guard
+git clone https://github.com/Amitk003/VibeGuard.git
+cd VibeGuard
 npm install
 npm run compile
 ```
@@ -108,7 +108,7 @@ console.log("App started on port:", process.env.PORT);
 We welcome contributions! Here's how you can help:
 
 ### 🐛 Reporting Issues
-- Use the [GitHub Issues](https://github.com/Amitk003/vibe-guard/issues) page
+- Use the [GitHub Issues](https://github.com/Amitk003/VibeGuard/issues) page
 - Include code samples that trigger false positives/negatives
 - Provide your VS Code version and operating system
 
