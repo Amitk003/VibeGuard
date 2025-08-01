@@ -1,4 +1,6 @@
-# VibeGuard 🛡️
+# VibeGuard Security Assistant 🛡️
+
+Check it here: https://marketplace.visualstudio.com/items?itemName=amitk003.vibe-guard
 
 A real-time security assistant for developers that detects insecure code patterns and provides helpful warnings and best practices.
 
@@ -18,7 +20,7 @@ VibeGuard automatically scans your code in real-time and detects:
 - CORS policies allowing all origins (*)
 - Warns about potential security risks in production
 
-### 📁 Environment File Protection
+### 📁 Environment File Protectionwoo
 - Checks if `.env` files are properly ignored in `.gitignore`
 - Offers to automatically add `.env` to `.gitignore`
 
